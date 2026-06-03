@@ -1,0 +1,13 @@
+{
+  "name": "tcc-viewer",
+  "version": "1.0.0",
+  "description": "See every privacy permission macOS has ever tracked — in one UI",
+  "bin": {
+    "tcc-viewer": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "build": "bun build --compile src/index.ts --outfile dist/tcc-viewer"
+  },
+  "license": "MIT"
+}
