@@ -637,7 +637,7 @@ footer a:hover { color: var(--black); }
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-eyebrow">macOS Privacy Inspector</div>
+  <div class="hero-eyebrow">macOS Privacy Permissions</div>
   <h1>Your Mac is tracking <em>every</em> permission it&rsquo;s ever granted</h1>
   <p class="hero-sub">System Settings shows you a fraction. tcc-viewer shows you everything &mdash; every app, every permission type, every version, every date. One command, local only.</p>
   <div class="hero-install">
@@ -672,6 +672,14 @@ footer a:hover { color: var(--black); }
   </div>
 </section>
 
+<!-- EXPLAINER -->
+<section class="explainer reveal" style="padding: 60px 48px 0; max-width: 1200px; margin: 0 auto;">
+  <div style="max-width: 720px;">
+    <h2 style="font-family: var(--serif); font-size: 32px; letter-spacing: -0.02em; margin-bottom: 16px;">What is TCC?</h2>
+    <p style="font-size: 18px; line-height: 1.7; color: var(--grey-600);">Every time macOS asks &ldquo;Allow this app to access your Documents?&rdquo; &mdash; your answer gets stored in a hidden SQLite database called <strong style="color: var(--black);">TCC</strong> (Transparency, Consent, and Control). It records every permission for every app, going back to when you first set up your Mac. System Settings shows you a simplified view. The actual database has far more &mdash; and on most developer machines, it&rsquo;s full of junk.</p>
+  </div>
+</section>
+
 <!-- SCREENSHOT -->
 <section class="screenshot-section reveal">
   <div class="screenshot-wrap">
@@ -685,7 +693,7 @@ footer a:hover { color: var(--black); }
       <div class="mock-ui">
         <div class="mock-header">
           <div class="mock-title">TCC Viewer <span style="color:var(--grey-400);font-family:var(--sans);font-size:14px;font-weight:400;">for macOS</span></div>
-          <div class="mock-subtitle">Every privacy permission your Mac has ever tracked</div>
+          <div class="mock-subtitle">Every privacy permission your Mac has ever tracked &mdash; from a hidden database called TCC</div>
         </div>
         <div class="mock-stats">
           <div class="mock-stat"><div class="n">364</div><div class="l">Total Entries</div></div>
@@ -758,7 +766,7 @@ footer a:hover { color: var(--black); }
     <div class="feature-card">
       <div class="feature-num">01</div>
       <div class="feature-title">Both databases</div>
-      <div class="feature-desc">macOS splits permissions across a user-level and system-level TCC database. tcc-viewer reads both and merges them into one view.</div>
+      <div class="feature-desc">macOS splits permissions across two hidden databases &mdash; one per-user, one system-wide. Most tools only see one. tcc-viewer reads both and merges them into one view.</div>
     </div>
     <div class="feature-card">
       <div class="feature-num">02</div>
@@ -768,7 +776,7 @@ footer a:hover { color: var(--black); }
     <div class="feature-card">
       <div class="feature-num">03</div>
       <div class="feature-title">Stale entry tracking</div>
-      <div class="feature-desc">Old versions you&rsquo;re no longer running still have permissions. See exactly how many entries are dead weight in your TCC database.</div>
+      <div class="feature-desc">Old versions you&rsquo;re no longer running still have permissions. See exactly how many entries are dead weight cluttering your privacy settings.</div>
     </div>
     <div class="feature-card">
       <div class="feature-num">04</div>
@@ -802,7 +810,7 @@ footer a:hover { color: var(--black); }
       <div class="line"><span class="prompt-char">$</span><span class="cmd">tcc-viewer</span></div>
       <br>
       <div class="line"><span class="output">  tcc-viewer</span></div>
-      <div class="line"><span class="output">  Reading TCC databases...</span></div>
+      <div class="line"><span class="output">  Reading privacy databases...</span></div>
       <br>
       <div class="line"><span class="output green">  Found 364 entries</span></div>
       <div class="line"><span class="output green">  Serving at http://localhost:3847</span></div>
@@ -819,7 +827,7 @@ footer a:hover { color: var(--black); }
   <div class="trust-grid">
     <div class="trust-item">
       <h4>No network requests</h4>
-      <p>Zero. The web UI runs on localhost. Your TCC data never touches a server, an API, or a third-party service.</p>
+      <p>Zero. The web UI runs on localhost. Your permission data never touches a server, an API, or a third-party service.</p>
     </div>
     <div class="trust-item">
       <h4>Open source</h4>
@@ -827,7 +835,7 @@ footer a:hover { color: var(--black); }
     </div>
     <div class="trust-item">
       <h4>Read-only</h4>
-      <p>tcc-viewer only reads your TCC databases. It never modifies, deletes, or writes to them. SQLite read-only mode, enforced in code.</p>
+      <p>tcc-viewer only reads your permission databases. It never modifies, deletes, or writes to them. SQLite read-only mode, enforced in code.</p>
     </div>
   </div>
 </section>
